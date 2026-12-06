@@ -1,0 +1,5 @@
+production:
+  adapter: postgresql
+  host: db.meudominiosecrettsteste.com.br
+  port: 5432
+  database: app
